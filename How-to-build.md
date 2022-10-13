@@ -1,3 +1,3 @@
 # How to build
 ## Introduction
-**Windows11 only(It may work with Windows 10 or 7.)**
+**Windows11 only(It may work under windows 10.)**
